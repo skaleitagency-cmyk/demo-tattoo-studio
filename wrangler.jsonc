@@ -1,0 +1,10 @@
+{
+  // The name of the site on Cloudflare. It becomes part of the free web address.
+  "name": "demo-tattoo-studio",
+  // Tells Cloudflare which version of its system to use. You can leave this alone.
+  "compatibility_date": "2026-12-17",
+  // Tells Cloudflare which folder holds the website.
+  "assets": {
+    "directory": "./public/"
+  }
+}
